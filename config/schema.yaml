@@ -1,0 +1,30 @@
+target_column: Loan_Status
+id_columns:
+  - Loan_ID
+categorical_columns:
+  - Gender
+  - Married
+  - Dependents
+  - Education
+  - Self_Employed
+  - Credit_History
+  - Property_Area
+numerical_columns:
+  - ApplicantIncome
+  - CoapplicantIncome
+  - LoanAmount
+  - Loan_Amount_Term
+required_columns:
+  - Loan_ID
+  - Gender
+  - Married
+  - Dependents
+  - Education
+  - Self_Employed
+  - ApplicantIncome
+  - CoapplicantIncome
+  - LoanAmount
+  - Loan_Amount_Term
+  - Credit_History
+  - Property_Area
+  - Loan_Status
